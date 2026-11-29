@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0053
+legacy_id: P53
+slug: github-source-archive-version-identity
+title_zh: GitHub 源码 ZIP：要最新内容，还是固定版本？
+title_en: 'GitHub source ZIPs: Current code or an agreed version?'
+date: '2026-11-29'
+timezone: Asia/Shanghai
+archived_at: '2026-11-29T12:30:59+08:00'
+theme:
+  id: file-copies-and-sync
+  title: 产品如何让用户分清本机副本、同步内容与独立备份？
+  cycle_start: P0048
+  cycle_end: P0054
+content_type: case-comparison
+review_status: pending
+source:
+  filename: research.md
+  sha256: e6c37ca1f0be0b7cac197dbe0e41abde291df0098b0e707b88f780acb9b84561
+  checked_at: '2026-11-29'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-11-29T12:31:41+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 8fbf8b74f0426244d5a6801c543db7d1d13c9ecba603701c81430ebced2f8b2c
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-11-29T12:31:41+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 18e279bd7af980731e8ca7075a10dbda397c0bf5f6395cd4c99072a51a84b8b8
+    published_at: null
+    published_url: null
