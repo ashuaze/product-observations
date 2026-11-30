@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0054
+legacy_id: P54
+slug: file-copy-task-conditions-review
+title_zh: 文件保存成功后，哪项任务还成立？
+title_en: 'File copies: Define the task that must still work'
+date: '2026-11-30'
+timezone: Asia/Shanghai
+archived_at: '2026-11-30T12:33:11+08:00'
+theme:
+  id: file-copies-and-sync
+  title: 产品如何让用户分清本机副本、同步内容与独立备份？
+  cycle_start: P0048
+  cycle_end: P0054
+content_type: synthesis
+review_status: pending
+source:
+  filename: research.md
+  sha256: afe24b9a67836426f105ede67be9182253043bb1294d7442e898546ec53fb826
+  checked_at: '2026-11-30'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-11-30T12:33:11+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: c81bf44fad8983ef4c420f87a3deab3f20bf7be9ca177fb49f540b25e8beffc2
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-11-30T12:33:11+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: b71081dac600a299460512ef8a3c16810f979f6d8c43b54e838f788eccb8af55
+    published_at: null
+    published_url: null
