@@ -65,6 +65,7 @@
 | P0052 | 2026-11-28 | [Notion 导出：内容带走后，工作流程能重建吗？](posts/P0052-notion-export-workflow-rebuild/README.md) | 产品如何让用户分清本机副本、同步内容与独立备份？ | [草稿](posts/P0052-notion-export-workflow-rebuild/publish-zh.md) | [草稿](posts/P0052-notion-export-workflow-rebuild/publish-en.md) |
 | P0053 | 2026-11-29 | [GitHub 源码 ZIP：要最新内容，还是固定版本？](posts/P0053-github-source-archive-version-identity/README.md) | 产品如何让用户分清本机副本、同步内容与独立备份？ | [草稿](posts/P0053-github-source-archive-version-identity/publish-zh.md) | [草稿](posts/P0053-github-source-archive-version-identity/publish-en.md) |
 | P0054 | 2026-11-30 | [文件保存成功后，哪项任务还成立？](posts/P0054-file-copy-task-conditions-review/README.md) | 产品如何让用户分清本机副本、同步内容与独立备份？ | [草稿](posts/P0054-file-copy-task-conditions-review/publish-zh.md) | [草稿](posts/P0054-file-copy-task-conditions-review/publish-en.md) |
+| P0055 | 2026-12-01 | [Gmail 与 Shopify：“全选”的范围何时该跨页？](posts/P0055-gmail-shopify-select-all-scope/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0055-gmail-shopify-select-all-scope/publish-zh.md) | [草稿](posts/P0055-gmail-shopify-select-all-scope/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
