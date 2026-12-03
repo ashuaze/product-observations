@@ -67,6 +67,7 @@
 | P0054 | 2026-11-30 | [文件保存成功后，哪项任务还成立？](posts/P0054-file-copy-task-conditions-review/README.md) | 产品如何让用户分清本机副本、同步内容与独立备份？ | [草稿](posts/P0054-file-copy-task-conditions-review/publish-zh.md) | [草稿](posts/P0054-file-copy-task-conditions-review/publish-en.md) |
 | P0055 | 2026-12-01 | [Gmail 与 Shopify：“全选”的范围何时该跨页？](posts/P0055-gmail-shopify-select-all-scope/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0055-gmail-shopify-select-all-scope/publish-zh.md) | [草稿](posts/P0055-gmail-shopify-select-all-scope/publish-en.md) |
 | P0056 | 2026-12-02 | [Mailchimp 导入：哪些未新增联系人需要修复？](posts/P0056-mailchimp-import-repair-scope/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0056-mailchimp-import-repair-scope/publish-zh.md) | [草稿](posts/P0056-mailchimp-import-repair-scope/publish-en.md) |
+| P0057 | 2026-12-03 | [Zapier 与 GitHub Actions：重试会运行哪一版？](posts/P0057-zapier-github-retry-version/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0057-zapier-github-retry-version/publish-zh.md) | [草稿](posts/P0057-zapier-github-retry-version/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
