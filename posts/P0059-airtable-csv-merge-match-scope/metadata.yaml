@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0059
+legacy_id: P59
+slug: airtable-csv-merge-match-scope
+title_zh: Airtable CSV 合并：同一个匹配值会改动几条记录？
+title_en: 'Airtable CSV merges: how many records does a match change?'
+date: '2026-12-05'
+timezone: Asia/Shanghai
+archived_at: '2026-12-05T12:32:22+08:00'
+theme:
+  id: bulk-actions-scope-outcomes
+  title: 批量操作如何表达选择范围、部分成功与重试结果？
+  cycle_start: P0055
+  cycle_end: P0061
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 592af13f81b129e1f254a028198d51ef2735773759a0fcc2f396a5b93e923212
+  checked_at: '2026-12-05'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-05T12:32:22+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: ebec4cc61fcf2cf58300689bdce59723a679a7736618aa0fdeb93d3d1bd72322
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-05T12:32:22+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 1f65dd4eaac9bd87b110598b91fc386b7dd1cf1736417325649e9e4e876b8461
+    published_at: null
+    published_url: null
