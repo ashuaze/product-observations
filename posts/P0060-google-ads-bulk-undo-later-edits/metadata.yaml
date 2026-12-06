@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0060
+legacy_id: P60
+slug: google-ads-bulk-undo-later-edits
+title_zh: Google Ads 批量 Undo：撤销旧批次会覆盖后来的修改吗？
+title_en: 'Google Ads bulk Undo: what happens to later edits?'
+date: '2026-12-06'
+timezone: Asia/Shanghai
+archived_at: '2026-12-06T12:30:35+08:00'
+theme:
+  id: bulk-actions-scope-outcomes
+  title: 批量操作如何表达选择范围、部分成功与重试结果？
+  cycle_start: P0055
+  cycle_end: P0061
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 3e31159953305921d74f6b38501340b75792c21f9fe39dfc58c2fa3e84d1e91d
+  checked_at: '2026-12-06'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-06T12:30:35+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 29bf3a4bfbbacf3056e43a8a31cfe0b8bb0d4dbbea900c4790211ea6c8e37286
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-06T12:30:35+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: bd49eed1a98650cee9d8584554fa91e491d2da85554c21781d94657c196edb07
+    published_at: null
+    published_url: null

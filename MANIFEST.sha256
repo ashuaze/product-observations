@@ -2,7 +2,7 @@
 63cba7f5057556c5356feff18b2c4a8da3e8385980e830654488280f86aad008  ARCHIVE.md
 21d7bc33e68611c9bdbf4229bb6e815c1781376e2f5f1a36e756685304617735  BACKFILL-P0001-P0022.md
 78b34cfe8577bb3a4249f4139582614d1bb1e300224a9abae3b64ca85600e260  BACKFILL-P0023-P0025.md
-138b36b3c25e8c5d4c896d6b624f7c0ee6f352abd8822034ad4ed02080e5a085  README.md
+1695b08de92f13360512e8a00657fe455ad38350c1c8410dec0f0b65464d8da6  README.md
 61110af768ceecb70e9857be7ebd5ab268dc5c7837720bf2bc50fb8825c07faf  TRIAL-REPORT.md
 141845ea8456b02d9b4c5fd1c4881d0f75f3481a18489a460c26c414e296c58a  posts/P0001-duolingo-streak-freezes/README.md
 2b7729dfb279b96362278dddb01f88370e67ebcdb07a494d8659f19ce672ac3e  posts/P0001-duolingo-streak-freezes/metadata.yaml
@@ -305,3 +305,8 @@ cbbd11a105b551ac99f4753e82c43e1999051792ad2820728ff471cf92272941  posts/P0059-ai
 0bfd5b344155ca5ebb097191aa86d79b7c016826a4fbc624672a28557cfcee96  posts/P0059-airtable-csv-merge-match-scope/publish-en.md
 ec18eadbaddeb3612f8eac782995b4356fd7ad8b796fd4ad989dd813c65924ce  posts/P0059-airtable-csv-merge-match-scope/publish-zh.md
 592af13f81b129e1f254a028198d51ef2735773759a0fcc2f396a5b93e923212  posts/P0059-airtable-csv-merge-match-scope/research.md
+2a383854b2aa98805e4a4304433edbd25dd57c8cf483c09bb8fe3bfa27ba9712  posts/P0060-google-ads-bulk-undo-later-edits/README.md
+c7ec002a527370a5a15036c6a1b0cdbad26219dd4274f5cb36399d0406ffdd73  posts/P0060-google-ads-bulk-undo-later-edits/metadata.yaml
+d5bc0d298aa54d07892efda6b20632b40527ac9c16c51ee436f0816a07aac23e  posts/P0060-google-ads-bulk-undo-later-edits/publish-en.md
+c7eb0c7cf3b35b84e80e6ad5364fe8f681947a1202949065890b6d42f863e2c8  posts/P0060-google-ads-bulk-undo-later-edits/publish-zh.md
+3e31159953305921d74f6b38501340b75792c21f9fe39dfc58c2fa3e84d1e91d  posts/P0060-google-ads-bulk-undo-later-edits/research.md

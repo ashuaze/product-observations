@@ -70,6 +70,7 @@
 | P0057 | 2026-12-03 | [Zapier 与 GitHub Actions：重试会运行哪一版？](posts/P0057-zapier-github-retry-version/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0057-zapier-github-retry-version/publish-zh.md) | [草稿](posts/P0057-zapier-github-retry-version/publish-en.md) |
 | P0058 | 2026-12-04 | [S3 Batch Operations：完成状态该证明什么？](posts/P0058-s3-batch-status-outcome-evidence/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0058-s3-batch-status-outcome-evidence/publish-zh.md) | [草稿](posts/P0058-s3-batch-status-outcome-evidence/publish-en.md) |
 | P0059 | 2026-12-05 | [Airtable CSV 合并：同一个匹配值会改动几条记录？](posts/P0059-airtable-csv-merge-match-scope/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0059-airtable-csv-merge-match-scope/publish-zh.md) | [草稿](posts/P0059-airtable-csv-merge-match-scope/publish-en.md) |
+| P0060 | 2026-12-06 | [Google Ads 批量 Undo：撤销旧批次会覆盖后来的修改吗？](posts/P0060-google-ads-bulk-undo-later-edits/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0060-google-ads-bulk-undo-later-edits/publish-zh.md) | [草稿](posts/P0060-google-ads-bulk-undo-later-edits/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
