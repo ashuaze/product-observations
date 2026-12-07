@@ -2,7 +2,7 @@
 63cba7f5057556c5356feff18b2c4a8da3e8385980e830654488280f86aad008  ARCHIVE.md
 21d7bc33e68611c9bdbf4229bb6e815c1781376e2f5f1a36e756685304617735  BACKFILL-P0001-P0022.md
 78b34cfe8577bb3a4249f4139582614d1bb1e300224a9abae3b64ca85600e260  BACKFILL-P0023-P0025.md
-1695b08de92f13360512e8a00657fe455ad38350c1c8410dec0f0b65464d8da6  README.md
+e11f870d1bd12281d0ac14995b21c9a89b76d67a746aab9cb50cd3a0096c547a  README.md
 61110af768ceecb70e9857be7ebd5ab268dc5c7837720bf2bc50fb8825c07faf  TRIAL-REPORT.md
 141845ea8456b02d9b4c5fd1c4881d0f75f3481a18489a460c26c414e296c58a  posts/P0001-duolingo-streak-freezes/README.md
 2b7729dfb279b96362278dddb01f88370e67ebcdb07a494d8659f19ce672ac3e  posts/P0001-duolingo-streak-freezes/metadata.yaml
@@ -310,3 +310,8 @@ c7ec002a527370a5a15036c6a1b0cdbad26219dd4274f5cb36399d0406ffdd73  posts/P0060-go
 d5bc0d298aa54d07892efda6b20632b40527ac9c16c51ee436f0816a07aac23e  posts/P0060-google-ads-bulk-undo-later-edits/publish-en.md
 c7eb0c7cf3b35b84e80e6ad5364fe8f681947a1202949065890b6d42f863e2c8  posts/P0060-google-ads-bulk-undo-later-edits/publish-zh.md
 3e31159953305921d74f6b38501340b75792c21f9fe39dfc58c2fa3e84d1e91d  posts/P0060-google-ads-bulk-undo-later-edits/research.md
+ecc0f579a2bf919efc866654d9af959fd90e7efa45b88b24423ba797f5c3c59a  posts/P0061-bulk-repair-next-operation/README.md
+df8da9ee06953e5b900a109067af80be92a98d7bfbcaf89b257114b434d20ecf  posts/P0061-bulk-repair-next-operation/metadata.yaml
+da5db635a7268c8c24c983030918c7a79f8eadf10cba6d9b0e8c1c83118c704d  posts/P0061-bulk-repair-next-operation/publish-en.md
+11da30209dbfc8ec4efdd2ad291a632740d875db0807dd97b34f29bd7ae72088  posts/P0061-bulk-repair-next-operation/publish-zh.md
+a6e739327b5b2ba8a53c12daa9f4636527936420b30e6fda46bb20f95c3ddf59  posts/P0061-bulk-repair-next-operation/research.md

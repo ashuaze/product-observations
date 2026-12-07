@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0061
+legacy_id: P61
+slug: bulk-repair-next-operation
+title_zh: 批量修复之前，先定义下一次改动
+title_en: Before retrying a batch, define the next change
+date: '2026-12-07'
+timezone: Asia/Shanghai
+archived_at: '2026-12-07T12:38:50+08:00'
+theme:
+  id: bulk-actions-scope-outcomes
+  title: 批量操作如何表达选择范围、部分成功与重试结果？
+  cycle_start: P0055
+  cycle_end: P0061
+content_type: synthesis
+review_status: pending
+source:
+  filename: research.md
+  sha256: a6e739327b5b2ba8a53c12daa9f4636527936420b30e6fda46bb20f95c3ddf59
+  checked_at: '2026-12-07'
+  origin: original_synthesis_from_verified_research_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-07T12:38:50+08:00'
+    platform: x
+    post_count: 6
+    body_sha256: 29d85dedcc0e2f9fa96b3762d93e0f8261a18e10be3fe52afc1f15a08bd473be
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-07T12:38:50+08:00'
+    platform: x
+    post_count: 6
+    body_sha256: fd99a07c8c0652ee6f271822321c0ebe2bb2a5cd32fdc61788314cb9630e95b6
+    published_at: null
+    published_url: null
