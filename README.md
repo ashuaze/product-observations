@@ -73,6 +73,7 @@
 | P0060 | 2026-12-06 | [Google Ads 批量 Undo：撤销旧批次会覆盖后来的修改吗？](posts/P0060-google-ads-bulk-undo-later-edits/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0060-google-ads-bulk-undo-later-edits/publish-zh.md) | [草稿](posts/P0060-google-ads-bulk-undo-later-edits/publish-en.md) |
 | P0061 | 2026-12-07 | [批量修复之前，先定义下一次改动](posts/P0061-bulk-repair-next-operation/README.md) | 批量操作如何表达选择范围、部分成功与重试结果？ | [草稿](posts/P0061-bulk-repair-next-operation/publish-zh.md) | [草稿](posts/P0061-bulk-repair-next-operation/publish-en.md) |
 | P0062 | 2026-12-08 | [Google Calendar 专注时间：保护未来，还是改动已有安排？](posts/P0062-calendar-focus-invitation-scope/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0062-calendar-focus-invitation-scope/publish-zh.md) | [草稿](posts/P0062-calendar-focus-invitation-scope/publish-en.md) |
+| P0063 | 2026-12-09 | [Mailchimp 暂停流程：停止推进，等待仍可能到期](posts/P0063-mailchimp-pause-delay-clock/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0063-mailchimp-pause-delay-clock/publish-zh.md) | [草稿](posts/P0063-mailchimp-pause-delay-clock/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
