@@ -1,0 +1,44 @@
+schema_version: 1
+id: P0064
+legacy_id: P64
+slug: automation-off-waiting-work
+title_zh: Power Automate 与 Zapier：关掉流程，等待中的任务怎么办？
+title_en: 'Power Automate and Zapier: What happens to waiting work when you switch
+  off?'
+date: '2026-12-10'
+timezone: Asia/Shanghai
+archived_at: '2026-12-10T12:35:47+08:00'
+theme:
+  id: automation-trigger-control-boundaries
+  title: 产品如何让用户理解自动化何时会行动、何时会停止？
+  cycle_start: P0062
+  cycle_end: P0068
+content_type: case-comparison
+review_status: pending
+source:
+  filename: research.md
+  sha256: aae570542032a12f85ff0dc0d7ca383874f438bbe7c2e148719cd6ce67e73d82
+  checked_at: '2026-12-10'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-10T12:35:47+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: a9362629b04a9779fa7d58f80b47af6800822d6b8ef6a732948a645c32cccd0f
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-10T12:35:47+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: 48007ef3a0362d12047b0b7fb7e912b8b2d6b5328b0bc2dc5b914ea95bcd8e54
+    published_at: null
+    published_url: null
