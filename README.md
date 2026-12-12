@@ -76,6 +76,7 @@
 | P0063 | 2026-12-09 | [Mailchimp 暂停流程：停止推进，等待仍可能到期](posts/P0063-mailchimp-pause-delay-clock/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0063-mailchimp-pause-delay-clock/publish-zh.md) | [草稿](posts/P0063-mailchimp-pause-delay-clock/publish-en.md) |
 | P0064 | 2026-12-10 | [Power Automate 与 Zapier：关掉流程，等待中的任务怎么办？](posts/P0064-automation-off-waiting-work/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0064-automation-off-waiting-work/publish-zh.md) | [草稿](posts/P0064-automation-off-waiting-work/publish-en.md) |
 | P0065 | 2026-12-11 | [Home Assistant 开门提醒：五分钟从哪次开门算起？](posts/P0065-home-assistant-retrigger-rules/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0065-home-assistant-retrigger-rules/publish-zh.md) | [草稿](posts/P0065-home-assistant-retrigger-rules/publish-en.md) |
+| P0066 | 2026-12-12 | [Shopify Flow 等待后刷新：补了图，还要打缺图标签吗？](posts/P0066-shopify-flow-wait-data-refresh/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0066-shopify-flow-wait-data-refresh/publish-zh.md) | [草稿](posts/P0066-shopify-flow-wait-data-refresh/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期

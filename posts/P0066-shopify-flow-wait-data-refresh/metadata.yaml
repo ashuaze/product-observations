@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0066
+legacy_id: P66
+slug: shopify-flow-wait-data-refresh
+title_zh: Shopify Flow 等待后刷新：补了图，还要打缺图标签吗？
+title_en: 'Shopify Flow Wait: should a fixed item still be tagged?'
+date: '2026-12-12'
+timezone: Asia/Shanghai
+archived_at: '2026-12-12T12:31:57+08:00'
+theme:
+  id: automation-trigger-control-boundaries
+  title: 产品如何让用户理解自动化何时会行动、何时会停止？
+  cycle_start: P0062
+  cycle_end: P0068
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 9f730e48bc4d6110a7c741a341274955c678dafab4c990da5d8fd4266d7ad6f5
+  checked_at: '2026-12-12'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-12T12:31:57+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: aa13646b97b34bd73421549aedcf00f22aae448abef4c41b497c53a76cd70e07
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-12T12:31:57+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 8c37299ea097701cb0a13ebafda1f380a6384f7e833db602f687def5007ba5e9
+    published_at: null
+    published_url: null
