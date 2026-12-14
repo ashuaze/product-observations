@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0068
+legacy_id: P68
+slug: automation-boundaries-review
+title_zh: 自动化规则验收：到了中午，这条回访还会发吗？
+title_en: 'Testing automation rules: will the noon follow-up still send?'
+date: '2026-12-14'
+timezone: Asia/Shanghai
+archived_at: '2026-12-14T12:30:33+08:00'
+theme:
+  id: automation-trigger-control-boundaries
+  title: 产品如何让用户理解自动化何时会行动、何时会停止？
+  cycle_start: P0062
+  cycle_end: P0068
+content_type: synthesis
+review_status: pending
+source:
+  filename: research.md
+  sha256: 94eca4f20affad859b391593bbe29d93948b94d886d23e24963c4f0dff074080
+  checked_at: '2026-12-14'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-14T12:30:33+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: d050acfb5fce34104a3c5c584596ab6949352222ef5e1d39e78610b939bdec29
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-14T12:30:33+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: c77e2384ab6de76d5bce7e1a764826cb1bc00a29439b48641299e403b88a466a
+    published_at: null
+    published_url: null
