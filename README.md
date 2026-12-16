@@ -80,6 +80,7 @@
 | P0067 | 2026-12-13 | [Airtable 评审通知：字段满足条件，稿件就该交接了吗？](posts/P0067-airtable-review-handoff/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0067-airtable-review-handoff/publish-zh.md) | [草稿](posts/P0067-airtable-review-handoff/publish-en.md) |
 | P0068 | 2026-12-14 | [自动化规则验收：到了中午，这条回访还会发吗？](posts/P0068-automation-boundaries-review/README.md) | 产品如何让用户理解自动化何时会行动、何时会停止？ | [草稿](posts/P0068-automation-boundaries-review/publish-zh.md) | [草稿](posts/P0068-automation-boundaries-review/publish-en.md) |
 | P0069 | 2026-12-15 | [Gmail 搜索零结果：你刚才搜了哪里？](posts/P0069-gmail-search-scope/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0069-gmail-search-scope/publish-zh.md) | [草稿](posts/P0069-gmail-search-scope/publish-en.md) |
+| P0070 | 2026-12-16 | [Spotlight 搜不到文件时，先看索引是否还在更新](posts/P0070-spotlight-index-progress/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0070-spotlight-index-progress/publish-zh.md) | [草稿](posts/P0070-spotlight-index-progress/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
