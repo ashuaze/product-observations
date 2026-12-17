@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0071
+legacy_id: P71
+slug: sharepoint-search-permissions
+title_zh: SharePoint 搜索零结果能说明什么？
+title_en: What does a zero-result SharePoint search tell you?
+date: '2026-12-17'
+timezone: Asia/Shanghai
+archived_at: '2026-12-17T12:34:13+08:00'
+theme:
+  id: search-coverage-boundaries
+  title: 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？
+  cycle_start: P0069
+  cycle_end: P0075
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 689d3f1e34cebbd7ff045b41833f7d2b9320ce2a4f000bbd575af812b466aef0
+  checked_at: '2026-12-17'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-17T12:34:13+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 17fc434632f6f386aa6c23de1cccf43f26876f1d7e16af928a9f5051bdfc2561
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-17T12:34:13+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 44b33566b417f5d0dc2bc66f03839c825b80efcd2418de3f0230a3674549c872
+    published_at: null
+    published_url: null
