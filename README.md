@@ -82,6 +82,7 @@
 | P0069 | 2026-12-15 | [Gmail 搜索零结果：你刚才搜了哪里？](posts/P0069-gmail-search-scope/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0069-gmail-search-scope/publish-zh.md) | [草稿](posts/P0069-gmail-search-scope/publish-en.md) |
 | P0070 | 2026-12-16 | [Spotlight 搜不到文件时，先看索引是否还在更新](posts/P0070-spotlight-index-progress/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0070-spotlight-index-progress/publish-zh.md) | [草稿](posts/P0070-spotlight-index-progress/publish-en.md) |
 | P0071 | 2026-12-17 | [SharePoint 搜索零结果能说明什么？](posts/P0071-sharepoint-search-permissions/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0071-sharepoint-search-permissions/publish-zh.md) | [草稿](posts/P0071-sharepoint-search-permissions/publish-en.md) |
+| P0072 | 2026-12-18 | [GitHub 代码搜索到第 100 条后，迁移清单还差什么？](posts/P0072-github-code-search-result-cap/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0072-github-code-search-result-cap/publish-zh.md) | [草稿](posts/P0072-github-code-search-result-cap/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
