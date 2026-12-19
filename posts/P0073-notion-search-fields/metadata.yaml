@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0073
+legacy_id: P73
+slug: notion-search-fields
+title_zh: Notion 搜项目，词写在哪儿会改变搜索结果
+title_en: Where you write it changes how you find it in Notion
+date: '2026-12-19'
+timezone: Asia/Shanghai
+archived_at: '2026-12-19T12:32:20+08:00'
+theme:
+  id: search-coverage-boundaries
+  title: 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？
+  cycle_start: P0069
+  cycle_end: P0075
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: ff5ae8a19cd29faff659b2bdeeb3ea44a02c0067c336cabde16a84f89f5be49b
+  checked_at: '2026-12-19'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-19T12:32:20+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: bc69e2fcef40c253e9dbd0a176da75338d00a8d76de21d7c2f329349dd081af6
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-19T12:32:20+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: e617d72986660572f8c817f7db073e78c84e812f6f38955742c45be500f6d118
+    published_at: null
+    published_url: null
