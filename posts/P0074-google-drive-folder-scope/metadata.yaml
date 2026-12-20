@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0074
+legacy_id: P74
+slug: google-drive-folder-scope
+title_zh: Google Drive 搜索，范围越窄不一定越接近答案
+title_en: A narrower Google Drive search is not always closer to the answer
+date: '2026-12-20'
+timezone: Asia/Shanghai
+archived_at: '2026-12-20T12:32:40+08:00'
+theme:
+  id: search-coverage-boundaries
+  title: 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？
+  cycle_start: P0069
+  cycle_end: P0075
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: db353fbe34a41783e3e10c1d1e385635a2f5cb27ed404823311270736a85900a
+  checked_at: '2026-12-20'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-20T12:32:40+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: e60be6ccadc3628eff6fb8ad71e1eb45a40dbb13e72eed1d7114f496af5a15ce
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-20T12:32:40+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 6e851d367f1f37b2d09aa5acbe089902c8df567b0203f792555a22169bb445a1
+    published_at: null
+    published_url: null
