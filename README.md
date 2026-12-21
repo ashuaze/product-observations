@@ -85,6 +85,7 @@
 | P0072 | 2026-12-18 | [GitHub 代码搜索到第 100 条后，迁移清单还差什么？](posts/P0072-github-code-search-result-cap/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0072-github-code-search-result-cap/publish-zh.md) | [草稿](posts/P0072-github-code-search-result-cap/publish-en.md) |
 | P0073 | 2026-12-19 | [Notion 搜项目，词写在哪儿会改变搜索结果](posts/P0073-notion-search-fields/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0073-notion-search-fields/publish-zh.md) | [草稿](posts/P0073-notion-search-fields/publish-en.md) |
 | P0074 | 2026-12-20 | [Google Drive 搜索，范围越窄不一定越接近答案](posts/P0074-google-drive-folder-scope/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0074-google-drive-folder-scope/publish-zh.md) | [草稿](posts/P0074-google-drive-folder-scope/publish-en.md) |
+| P0075 | 2026-12-21 | [搜索结果能证明什么，不能证明什么？](posts/P0075-search-coverage-synthesis/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0075-search-coverage-synthesis/publish-zh.md) | [草稿](posts/P0075-search-coverage-synthesis/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期

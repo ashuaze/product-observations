@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0075
+legacy_id: P75
+slug: search-coverage-synthesis
+title_zh: 搜索结果能证明什么，不能证明什么？
+title_en: What a search result can prove, and what it cannot
+date: '2026-12-21'
+timezone: Asia/Shanghai
+archived_at: '2026-12-21T12:29:03+08:00'
+theme:
+  id: search-coverage-boundaries
+  title: 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？
+  cycle_start: P0069
+  cycle_end: P0075
+content_type: synthesis
+review_status: pending
+source:
+  filename: research.md
+  sha256: 1478a81716ffa4867decea967d414e3ffa0984882a5d1705a5f8eddecb262f49
+  checked_at: '2026-12-21'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-21T12:29:03+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: f317b19abb345671163a16b4ef1a700bca48bc5532e19096c03d2b05072485a1
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-21T12:29:03+08:00'
+    platform: x
+    post_count: 5
+    body_sha256: 9da9f9477c806e5fc85c0de73c8b22f6ebfa41f2a0f24f3b00ac4540a369c7f2
+    published_at: null
+    published_url: null
