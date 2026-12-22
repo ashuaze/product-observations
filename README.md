@@ -86,6 +86,7 @@
 | P0073 | 2026-12-19 | [Notion 搜项目，词写在哪儿会改变搜索结果](posts/P0073-notion-search-fields/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0073-notion-search-fields/publish-zh.md) | [草稿](posts/P0073-notion-search-fields/publish-en.md) |
 | P0074 | 2026-12-20 | [Google Drive 搜索，范围越窄不一定越接近答案](posts/P0074-google-drive-folder-scope/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0074-google-drive-folder-scope/publish-zh.md) | [草稿](posts/P0074-google-drive-folder-scope/publish-en.md) |
 | P0075 | 2026-12-21 | [搜索结果能证明什么，不能证明什么？](posts/P0075-search-coverage-synthesis/README.md) | 产品如何让用户判断搜索结果覆盖了什么、遗漏了什么？ | [草稿](posts/P0075-search-coverage-synthesis/publish-zh.md) | [草稿](posts/P0075-search-coverage-synthesis/publish-en.md) |
+| P0076 | 2026-12-22 | [“已备份”不等于“现在可以放心删除原件”](posts/P0076-photo-backup-status/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0076-photo-backup-status/publish-zh.md) | [草稿](posts/P0076-photo-backup-status/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
