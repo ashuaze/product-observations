@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0078
+legacy_id: P78
+slug: youtube-playback-readiness
+title_zh: YouTube 可以发布时，观众能看清吗？
+title_en: YouTube lets you publish. Can viewers read the screen?
+date: '2026-12-24'
+timezone: Asia/Shanghai
+archived_at: '2026-12-24T12:36:37+08:00'
+theme:
+  id: background-task-completion-evidence
+  title: 产品如何让用户确认后台任务真的完成？
+  cycle_start: P0076
+  cycle_end: P0082
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 6cd73f37391e63c5e1aa33a20eaad8f0109805a67d8f908ed830cf5be3ecf4fc
+  checked_at: '2026-12-24'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-24T12:36:37+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 79132f64325bb60062e0f4e13678ce66f10bc9a28e8212d55464cd23763fa4bc
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-24T12:36:37+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 05d3e6a1755511a8269714f52c747175ac536a0a990960afb82e11bbfb024ade
+    published_at: null
+    published_url: null
