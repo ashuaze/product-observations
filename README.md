@@ -91,6 +91,7 @@
 | P0078 | 2026-12-24 | [YouTube 可以发布时，观众能看清吗？](posts/P0078-youtube-playback-readiness/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0078-youtube-playback-readiness/publish-zh.md) | [草稿](posts/P0078-youtube-playback-readiness/publish-en.md) |
 | P0079 | 2026-12-25 | [应用更新到了 5%，已有多少人用上新版？](posts/P0079-app-update-rollout-reach/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0079-app-update-rollout-reach/publish-zh.md) | [草稿](posts/P0079-app-update-rollout-reach/publish-en.md) |
 | P0080 | 2026-12-26 | [导出完成后，用户还有多久能取文件？](posts/P0080-export-pickup-window/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0080-export-pickup-window/publish-zh.md) | [草稿](posts/P0080-export-pickup-window/publish-en.md) |
+| P0081 | 2026-12-27 | [确认邮件显示已送达，客户去哪找预订编号？](posts/P0081-email-delivery-handoff/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0081-email-delivery-handoff/publish-zh.md) | [草稿](posts/P0081-email-delivery-handoff/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期

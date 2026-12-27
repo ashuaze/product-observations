@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0081
+legacy_id: P81
+slug: email-delivery-handoff
+title_zh: 确认邮件显示已送达，客户去哪找预订编号？
+title_en: The email says delivered. Where can customers find their booking?
+date: '2026-12-27'
+timezone: Asia/Shanghai
+archived_at: '2026-12-27T12:36:08+08:00'
+theme:
+  id: background-task-completion-evidence
+  title: 产品如何让用户确认后台任务真的完成？
+  cycle_start: P0076
+  cycle_end: P0082
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 07c2d7932c71650d8754941bdc07ee8c13a71fbed4c048abd25cb74303594f4f
+  checked_at: '2026-12-27'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-27T12:36:08+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: a68655a7a9c918e43483fc62bc592dc0f9a7ef250a01dbcce9f7338f4495abff
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-27T12:36:08+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 2be59a5352072efaf4351dca71120b4a4ad2c148adfeaf387bed4574fa843810
+    published_at: null
+    published_url: null
