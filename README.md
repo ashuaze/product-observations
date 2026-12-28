@@ -92,6 +92,7 @@
 | P0079 | 2026-12-25 | [应用更新到了 5%，已有多少人用上新版？](posts/P0079-app-update-rollout-reach/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0079-app-update-rollout-reach/publish-zh.md) | [草稿](posts/P0079-app-update-rollout-reach/publish-en.md) |
 | P0080 | 2026-12-26 | [导出完成后，用户还有多久能取文件？](posts/P0080-export-pickup-window/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0080-export-pickup-window/publish-zh.md) | [草稿](posts/P0080-export-pickup-window/publish-en.md) |
 | P0081 | 2026-12-27 | [确认邮件显示已送达，客户去哪找预订编号？](posts/P0081-email-delivery-handoff/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0081-email-delivery-handoff/publish-zh.md) | [草稿](posts/P0081-email-delivery-handoff/publish-en.md) |
+| P0082 | 2026-12-28 | [后台任务显示完成，用户接下来能做什么？](posts/P0082-background-task-completion/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0082-background-task-completion/publish-zh.md) | [草稿](posts/P0082-background-task-completion/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
