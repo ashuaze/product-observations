@@ -93,6 +93,7 @@
 | P0080 | 2026-12-26 | [导出完成后，用户还有多久能取文件？](posts/P0080-export-pickup-window/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0080-export-pickup-window/publish-zh.md) | [草稿](posts/P0080-export-pickup-window/publish-en.md) |
 | P0081 | 2026-12-27 | [确认邮件显示已送达，客户去哪找预订编号？](posts/P0081-email-delivery-handoff/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0081-email-delivery-handoff/publish-zh.md) | [草稿](posts/P0081-email-delivery-handoff/publish-en.md) |
 | P0082 | 2026-12-28 | [后台任务显示完成，用户接下来能做什么？](posts/P0082-background-task-completion/README.md) | 产品如何让用户确认后台任务真的完成？ | [草稿](posts/P0082-background-task-completion/publish-zh.md) | [草稿](posts/P0082-background-task-completion/publish-en.md) |
+| P0083 | 2026-12-29 | [重复会议改时间，假期那一场怎么办？](posts/P0083-recurring-calendar-exceptions/README.md) | 产品如何让重复安排应对例外？ | [草稿](posts/P0083-recurring-calendar-exceptions/publish-zh.md) | [草稿](posts/P0083-recurring-calendar-exceptions/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
