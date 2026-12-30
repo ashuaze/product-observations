@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0084
+legacy_id: P84
+slug: todoist-recurring-task-anchors
+title_zh: Todoist 晚一天完成，下次按哪天算？
+title_en: A Todoist task was done a day late. When is it due again?
+date: '2026-12-30'
+timezone: Asia/Shanghai
+archived_at: '2026-12-30T12:30:46+08:00'
+theme:
+  id: recurring-schedule-exceptions
+  title: 产品如何让重复安排应对例外？
+  cycle_start: P0083
+  cycle_end: P0089
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: d9f7452202078ae485ffc5e8e7ccb99ec131b75c7e7cd0395c91ffa01f10d711
+  checked_at: '2026-12-30'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-30T12:30:46+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 91aef0336746ca8a946bd86c4e1284aa9a6907947c2b725aeec49f98629def3e
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2026-12-30T12:30:46+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 5ada5192ee58a88482c0065c5805733fc5c877f6a5063614dab92304bb99e0c6
+    published_at: null
+    published_url: null
