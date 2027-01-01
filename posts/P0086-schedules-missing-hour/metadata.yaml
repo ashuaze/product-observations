@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0086
+legacy_id: P86
+slug: schedules-missing-hour
+title_zh: 每天 2:30 的报表，遇到少一小时怎么办？
+title_en: What happens to the 2:30 a.m. report when the clock jumps?
+date: '2027-01-01'
+timezone: Asia/Shanghai
+archived_at: '2027-01-01T12:34:51+08:00'
+theme:
+  id: recurring-schedule-exceptions
+  title: 产品如何让重复安排应对例外？
+  cycle_start: P0083
+  cycle_end: P0089
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 222b42a8c7d028c717103a3bfd0a2e0d6b5763a8c65b3f78bda77f3254c35dfe
+  checked_at: '2027-01-01'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2027-01-01T12:34:51+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 6b868fed3ba2db84585adfb85b9722ddad5d707d189d6038eaa7b9a78f28fe98
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2027-01-01T12:34:51+08:00'
+    platform: x
+    post_count: 4
+    body_sha256: 19ee70d2b111355d0f5bdf924c3116609c0187e40844cebc976243a86e1dc70d
+    published_at: null
+    published_url: null

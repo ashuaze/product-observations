@@ -96,6 +96,7 @@
 | P0083 | 2026-12-29 | [重复会议改时间，假期那一场怎么办？](posts/P0083-recurring-calendar-exceptions/README.md) | 产品如何让重复安排应对例外？ | [草稿](posts/P0083-recurring-calendar-exceptions/publish-zh.md) | [草稿](posts/P0083-recurring-calendar-exceptions/publish-en.md) |
 | P0084 | 2026-12-30 | [Todoist 晚一天完成，下次按哪天算？](posts/P0084-todoist-recurring-task-anchors/README.md) | 产品如何让重复安排应对例外？ | [草稿](posts/P0084-todoist-recurring-task-anchors/publish-zh.md) | [草稿](posts/P0084-todoist-recurring-task-anchors/publish-en.md) |
 | P0085 | 2026-12-31 | [订购频率改了，周五那单还会走吗？](posts/P0085-subscription-next-order/README.md) | 产品如何让重复安排应对例外？ | [草稿](posts/P0085-subscription-next-order/publish-zh.md) | [草稿](posts/P0085-subscription-next-order/publish-en.md) |
+| P0086 | 2027-01-01 | [每天 2:30 的报表，遇到少一小时怎么办？](posts/P0086-schedules-missing-hour/README.md) | 产品如何让重复安排应对例外？ | [草稿](posts/P0086-schedules-missing-hour/publish-zh.md) | [草稿](posts/P0086-schedules-missing-hour/publish-en.md) |
 <!-- ARCHIVE:END -->
 
 ## 研究周期
