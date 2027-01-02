@@ -1,0 +1,43 @@
+schema_version: 1
+id: P0087
+legacy_id: P87
+slug: booking-cancellation-reopens-slot
+title_zh: 取消了预约，空出来的时间还接单吗？
+title_en: When you cancel an appointment, can someone else book it?
+date: '2027-01-02'
+timezone: Asia/Shanghai
+archived_at: '2027-01-02T12:35:56+08:00'
+theme:
+  id: recurring-schedule-exceptions
+  title: 产品如何让重复安排应对例外？
+  cycle_start: P0083
+  cycle_end: P0089
+content_type: short-observation
+review_status: pending
+source:
+  filename: research.md
+  sha256: 2ec8f28c05cfb3d79cc4b46dca282e31072b62aeb65673b5e2c0c1cefc91bd42
+  checked_at: '2027-01-02'
+  origin: original_research_written_in_this_run
+  url: null
+languages:
+  en:
+    file: publish-en.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2027-01-02T12:35:56+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 60502104df4182cb0f2a64eb2dd656e026d1e0f15349f8a8b8d8cc14c8477765
+    published_at: null
+    published_url: null
+  zh:
+    file: publish-zh.md
+    status: draft
+    origin: independently_written_from_same_verified_research
+    prepared_at: '2027-01-02T12:35:56+08:00'
+    platform: x
+    post_count: 3
+    body_sha256: 224bab14df68dec04b4aabdc98f7c4866ec6bb7506f4d16aefc306d75f497a8a
+    published_at: null
+    published_url: null
